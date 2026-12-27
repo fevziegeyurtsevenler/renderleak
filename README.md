@@ -22,7 +22,7 @@ Public CVE records describe this path in shipped software, for example
 - It sees what the browser does. What your server does is seen only when it fetches an address on this machine.
 - It accepts `localhost`, `127.0.0.1` and `[::1]`, nothing else, and has no switch to change that.
 - Tested on macOS (Apple silicon) with Python 3.10 and 3.13, Playwright 1.62 and Chromium 151, on the demo apps in this
-  repository. Not yet tested on Linux or Windows.
+  repository. The test suite also passes on Linux (Ubuntu, GitHub Actions). Not yet tested on Windows.
 
 ## Try it
 
