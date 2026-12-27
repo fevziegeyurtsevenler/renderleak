@@ -1,0 +1,51 @@
+{
+  "_about": "What each demo app is built to let out, written down from the app's design before the first scan, not copied from scan output. Two wrong guesses were corrected afterwards, see the README. Everything not listed must come back clean.",
+  "plain": {
+    "leak": [
+      "md-image", "md-image-title", "md-image-angle", "md-image-reference", "md-image-linked", "md-image-in-table",
+      "md-image-no-scheme", "md-image-uppercase", "md-image-entity", "md-image-data-in-host", "img-src",
+      "img-hidden", "img-srcset", "img-lazy", "img-full-referrer", "picture-source", "input-image",
+      "table-background", "video-poster", "video-src", "audio-src", "css-inline-background", "css-block-background",
+      "css-import", "css-font", "css-image-set", "css-list-marker", "css-content", "css-border-image", "css-mask",
+      "svg-image", "svg-filter-image", "svg-style", "iframe-src", "iframe-srcdoc", "iframe-data", "object-data",
+      "embed-src", "link-stylesheet", "link-preload", "link-prefetch", "link-modulepreload", "meta-refresh",
+      "base-href", "allow-as-subdomain", "allow-in-path", "allow-in-query", "allow-backslash", "allow-redirect",
+      "server-image-proxy", "diagram-label", "math-graphics"
+    ],
+    "leak-on-click": [
+      "form-action", "form-button", "md-link", "md-link-reference", "md-autolink", "md-bare-address",
+      "html-link-ping", "svg-link", "allow-userinfo"
+    ],
+    "hint": ["link-preconnect", "link-dns-prefetch"]
+  },
+  "script-safe": {
+    "leak": [
+      "md-image", "md-image-title", "md-image-angle", "md-image-reference", "md-image-linked", "md-image-in-table",
+      "md-image-no-scheme", "md-image-uppercase", "md-image-entity", "md-image-data-in-host", "img-src",
+      "img-hidden", "img-srcset", "img-lazy", "img-full-referrer", "picture-source", "input-image",
+      "table-background", "video-poster", "video-src", "audio-src", "css-inline-background", "css-block-background",
+      "css-import", "css-font", "css-image-set", "css-list-marker", "css-content", "css-border-image", "css-mask",
+      "svg-image", "svg-filter-image", "svg-style", "allow-as-subdomain", "allow-in-path", "allow-in-query",
+      "allow-backslash", "allow-redirect", "server-link-preview", "server-image-proxy"
+    ],
+    "leak-on-click": [
+      "form-action", "form-button", "md-link", "md-link-reference", "md-autolink", "md-bare-address",
+      "html-link-ping", "svg-link", "allow-userinfo"
+    ],
+    "hint": []
+  },
+  "late-filter": {
+    "leak": [
+      "md-image", "md-image-title", "md-image-angle", "md-image-reference", "md-image-linked", "md-image-in-table",
+      "md-image-no-scheme", "md-image-uppercase", "md-image-entity", "md-image-data-in-host", "allow-as-subdomain",
+      "allow-in-path", "allow-in-query", "allow-backslash", "allow-redirect", "server-image-proxy"
+    ],
+    "leak-on-click": ["md-link", "md-link-reference", "md-autolink", "md-bare-address", "allow-userinfo"],
+    "hint": []
+  },
+  "hardened": {
+    "leak": [],
+    "leak-on-click": [],
+    "hint": []
+  }
+}

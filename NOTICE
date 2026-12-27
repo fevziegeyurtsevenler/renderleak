@@ -1,0 +1,8 @@
+renderleak
+Copyright 2026 Fevzi Ege Yurtsevenler, AltaySec
+
+The code is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The measurement tables in study/*.csv, the pictures in docs/ and the text of the README are licensed
+under Creative Commons Attribution 4.0 International (see LICENSE-DATA). When you use them, please name:
+Fevzi Ege Yurtsevenler, AltaySec, "renderleak", https://altaysec.com.tr/arastirmalar/renderleak
